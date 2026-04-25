@@ -1,0 +1,20 @@
+﻿# Database files (per-machine, auto-created)
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads and outputs
+uploads/
+ai_test_output.txt
+
+# Screenshots
+*.png
+
+# Debug logs
+*.txt
+*.log
+
+# OS files
+.DS_Store
